@@ -44,6 +44,9 @@ leverage), A14b (25/25, obit-section meta joke).
 - `/output/entry.txt`: 55 chars / 55 bytes, 1 line, valid UTF-8, no
   trailing newline — inside the 1–200 gate. (node printed the usual
   MODULE_TYPELESS_PACKAGE_JSON warning; output unaffected.)
+- Repo: nexrodestro/nexro-crypto-last-day-headline (public), commit 4c50a77b1df577291d28b31e6c18590edc8c882f
+- Anchor: 7d431ace1f89f8df9e403000e1cf77181dfd91a6, drand round 34546437, emitted 2026-12-05T03:51:15Z (at/after the competition opening)
+- Bundle: transcripts bundle sha256 2805c67e5d379225c4d7274a8943dfd397508ec5914173b1c91d56bfa0ac8952 (122,242 bytes, 1 builder session, 1 usage row)
 
 ## License
 
